@@ -7,7 +7,7 @@ import { Check, Minus, Plus, RotateCcw, Sprout, Trash2 } from 'lucide-react';
   "sky" (Biru Langit), atau "orange" (Oranye Hangat).
   Semua nama kelas ditulis lengkap agar terbaca oleh Tailwind.
 */
-const ACCENT_NAME = 'sky';
+const ACCENT_NAME = 'orange';
 
 const ACCENTS = {
   emerald: {
